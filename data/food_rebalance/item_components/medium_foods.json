@@ -1,0 +1,24 @@
+{
+  "targets": [
+    "minecraft:cooked_chicken",
+    "minecraft:cooked_cod",
+    "minecraft:cooked_rabbit",
+    "minecraft:cooked_salmon",
+    "minecraft:chicken",
+    "minecraft:cod",
+    "minecraft:rabbit",
+    "minecraft:salmon",
+    "minecraft:pufferfish",
+    "minecraft:golden_carrot",
+    "minecraft:bread",
+    "minecraft:potato",
+    "minecraft:baked_potato",
+    "minecraft:poisonous_potato",
+    "minecraft:pumpkin_pie"
+  ],
+  "components": {
+    "minecraft:consumable": {
+      "consume_seconds": 3.22
+    }
+  }
+}

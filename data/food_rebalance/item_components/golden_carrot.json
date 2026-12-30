@@ -1,0 +1,9 @@
+{
+  "targets": "minecraft:golden_carrot",
+  "components": {
+    "minecraft:food": {
+      "nutrition": 8,
+      "saturation": 14.4
+    }
+  }
+}

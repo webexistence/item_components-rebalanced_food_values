@@ -1,0 +1,12 @@
+{
+  "targets": "minecraft:golden_apple",
+  "components": {
+    "minecraft:consumable": {
+      "on_consume_effects": [{"type":"minecraft:apply_effects", "effects":[
+        {"id":"minecraft:instant_health", "amplifier":0, "duration":1},
+        {"id":"minecraft:regeneration", "amplifier":1, "duration":100},
+        {"id":"minecraft:absorption", "duration":2400}
+      ]}]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "targets": "minecraft:mushroom_stew",
+  "components": {
+    "minecraft:food": {
+      "nutrition": 10,
+      "saturation": 7.2
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "targets": "minecraft:melon_slice",
+  "components": {
+    "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 0.6
+    }
+  }
+}

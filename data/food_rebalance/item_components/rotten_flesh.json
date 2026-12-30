@@ -1,0 +1,15 @@
+{
+  "targets": "minecraft:rotten_flesh",
+  "components": {
+    "minecraft:food": {
+      "nutrition": 2,
+      "saturation": 0.4
+    },
+    "minecraft:consumable": {
+      "consume_seconds": 3.22,
+      "on_consume_effects": [{"type":"minecraft:apply_effects", "effects":[
+        {"id":"minecraft:poison", "amplifier":0, "duration":600}
+      ]}]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "targets": "minecraft:enchanted_golden_apple",
+  "components": {
+    "minecraft:consumable": {
+      "on_consume_effects": [{"type":"minecraft:apply_effects", "effects":[
+        {"id":"minecraft:instant_health", "amplifier":4, "duration":1},
+        {"id":"minecraft:regeneration", "amplifier":1, "duration":400},
+        {"id":"minecraft:absorption", "amplifier":3, "duration":2400},
+        {"id":"minecraft:resistance", "duration":6000},
+        {"id":"minecraft:fire_resistance", "duration":6000}
+      ]}]
+    }
+  }
+}

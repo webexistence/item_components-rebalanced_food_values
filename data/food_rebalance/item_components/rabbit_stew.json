@@ -1,0 +1,9 @@
+{
+  "targets": "minecraft:rabbit_stew",
+  "components": {
+    "minecraft:food": {
+      "nutrition": 16,
+      "saturation": 19.2
+    }
+  }
+}

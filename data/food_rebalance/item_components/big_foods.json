@@ -1,0 +1,15 @@
+{
+  "targets": [
+    "minecraft:cooked_beef",
+    "minecraft:cooked_porkchop",
+    "minecraft:cooked_mutton",
+    "minecraft:beef",
+    "minecraft:porkchop",
+    "minecraft:mutton"
+  ],
+  "components": {
+    "minecraft:consumable": {
+      "consume_seconds": 5.15
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "targets": [
+    "minecraft:pumpkin", 
+    "minecraft:melon", 
+    "minecraft:cookie", 
+    "minecraft:glow_berries", 
+    "minecraft:melon_slice", 
+    "minecraft:sweet_berries", 
+    "minecraft:apple", 
+    "minecraft:enchanted_golden_apple", 
+    "minecraft:golden_apple", 
+    "minecraft:potato", 
+    "minecraft:baked_potato", 
+    "minecraft:poisonous_potato", 
+    "minecraft:carrot", 
+    "minecraft:golden_carrot", 
+    "minecraft:chorus_fruit", 
+    "minecraft:bread", 
+    "minecraft:cod", 
+    "minecraft:cooked_cod", 
+    "minecraft:salmon", 
+    "minecraft:cooked_salmon", 
+    "minecraft:pufferfish", 
+    "minecraft:tropical_fish", 
+    "minecraft:chicken", 
+    "minecraft:cooked_chicken", 
+    "minecraft:mutton", 
+    "minecraft:cooked_mutton", 
+    "minecraft:rabbit", 
+    "minecraft:cooked_rabbit", 
+    "minecraft:honey_bottle", 
+    "minecraft:beef", 
+    "minecraft:cooked_beef", 
+    "minecraft:porkchop", 
+    "minecraft:cooked_porkchop", 
+    "minecraft:pumpkin_pie"
+  ],
+  "components": {
+    "minecraft:max_stack_size": 8
+  }
+}

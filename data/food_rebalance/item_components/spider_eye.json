@@ -1,0 +1,9 @@
+{
+  "targets": "minecraft:spider_eye",
+  "components": {
+    "minecraft:food": {
+      "nutrition": 1,
+      "saturation": 3.2
+    }
+  }
+}
