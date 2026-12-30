@@ -1,12 +1,12 @@
 {
-  "targets": [
+  "elements": [
     "minecraft:cake",
     "minecraft:beetroot_soup",
     "minecraft:mushroom_stew",
     "minecraft:rabbit_stew",
     "minecraft:suspicious_stew"
   ],
-  "components": {
+  "patch": {
     "minecraft:max_stack_size": 4
   }
 }

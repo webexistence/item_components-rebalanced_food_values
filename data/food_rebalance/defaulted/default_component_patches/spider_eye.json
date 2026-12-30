@@ -1,6 +1,6 @@
 {
-  "targets": "minecraft:spider_eye",
-  "components": {
+  "elements": "minecraft:spider_eye",
+  "patch": {
     "minecraft:food": {
       "nutrition": 1,
       "saturation": 3.2

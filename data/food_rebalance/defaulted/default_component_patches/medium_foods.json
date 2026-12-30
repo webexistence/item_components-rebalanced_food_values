@@ -1,5 +1,5 @@
 {
-  "targets": [
+  "elements": [
     "minecraft:cooked_chicken",
     "minecraft:cooked_cod",
     "minecraft:cooked_rabbit",
@@ -16,7 +16,7 @@
     "minecraft:poisonous_potato",
     "minecraft:pumpkin_pie"
   ],
-  "components": {
+  "patch": {
     "minecraft:consumable": {
       "consume_seconds": 3.22
     }

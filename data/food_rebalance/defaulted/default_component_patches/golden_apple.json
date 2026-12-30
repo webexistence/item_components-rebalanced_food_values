@@ -1,6 +1,6 @@
 {
-  "targets": "minecraft:golden_apple",
-  "components": {
+  "elements": "minecraft:golden_apple",
+  "patch": {
     "minecraft:consumable": {
       "on_consume_effects": [{"type":"minecraft:apply_effects", "effects":[
         {"id":"minecraft:instant_health", "amplifier":0, "duration":1},

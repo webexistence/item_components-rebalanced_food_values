@@ -1,6 +1,6 @@
 {
-  "targets": "minecraft:melon_slice",
-  "components": {
+  "elements": "minecraft:beetroot",
+  "patch": {
     "minecraft:food": {
       "nutrition": 1,
       "saturation": 0.6

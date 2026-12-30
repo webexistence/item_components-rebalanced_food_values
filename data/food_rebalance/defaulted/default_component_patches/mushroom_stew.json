@@ -1,6 +1,6 @@
 {
-  "targets": "minecraft:mushroom_stew",
-  "components": {
+  "elements": "minecraft:mushroom_stew",
+  "patch": {
     "minecraft:food": {
       "nutrition": 10,
       "saturation": 7.2

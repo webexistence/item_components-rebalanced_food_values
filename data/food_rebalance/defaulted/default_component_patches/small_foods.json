@@ -1,11 +1,11 @@
 {
-  "targets": [
+  "elements": [
     "minecraft:sweet_berries",
     "minecraft:glow_berries",
     "minecraft:cookie",
     "minecraft:melon_slice"
   ],
-  "components": {
+  "patch": {
     "minecraft:consumable": {
       "consume_seconds": 0.81
     }

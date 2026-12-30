@@ -1,9 +1,9 @@
 {
-  "targets": [
+  "elements": [
     "minecraft:red_mushroom",
     "minecraft:brown_mushroom"
   ],
-  "components": {
+  "patch": {
     "minecraft:max_stack_size": 16
   }
 }

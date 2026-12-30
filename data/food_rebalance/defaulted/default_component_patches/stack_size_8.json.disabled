@@ -1,5 +1,5 @@
 {
-  "targets": [
+  "elements": [
     "minecraft:pumpkin", 
     "minecraft:melon", 
     "minecraft:cookie", 
@@ -35,7 +35,7 @@
     "minecraft:cooked_porkchop", 
     "minecraft:pumpkin_pie"
   ],
-  "components": {
+  "patch": {
     "minecraft:max_stack_size": 8
   }
 }

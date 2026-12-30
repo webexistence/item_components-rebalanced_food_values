@@ -1,6 +1,6 @@
 {
-  "targets": "minecraft:rabbit_stew",
-  "components": {
+  "elements": "minecraft:rabbit_stew",
+  "patch": {
     "minecraft:food": {
       "nutrition": 16,
       "saturation": 19.2

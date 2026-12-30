@@ -1,6 +1,6 @@
 {
-  "targets": "minecraft:cookie",
-  "components": {
+  "elements": "minecraft:cookie",
+  "patch": {
     "minecraft:food": {
       "nutrition": 1,
       "saturation": 0.4

@@ -1,9 +1,9 @@
 {
-  "targets": [
+  "elements": [
     "minecraft:sweet_berries",
     "minecraft:glow_berries"
   ],
-  "components": {
+  "patch": {
     "minecraft:food": {
       "nutrition": 2,
       "saturation": 0.8
